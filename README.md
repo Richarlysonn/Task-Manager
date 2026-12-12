@@ -59,7 +59,7 @@ O sistema envia avisos internos e Web Push para prazos próximos ou vencidos:
 Clone o repositório e acesse a pasta do projeto:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/task-manager.git
+git clone https://github.com/Richarlysonn/task-manager.git
 cd task-manager
 ```
 
